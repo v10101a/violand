@@ -35,25 +35,19 @@ const { Content } = await render(cv);
                 >instagram</a
             >
             <a class="pill" href="https://www.github.com/v10101a">github</a>
-            <a
-                class="pill"
-                href="mailto:viola@computerart.llc>email</a>
+            <a class="pill" href="mailto:viola@computerart.llc">email</a>
         </p>
     </div>
-    <div class="
-                w-full"
-            >
-                {
-                    cv.data.description && (
-                        <p class="text-sm font-mono not-italic mx-2 lg:mx-0">
-                            {cv.data.description}
-                        </p>
-                    )
-                }
-                <div class="cv-container text-sm">
-                    <Content />
-                </div>
-            </a>
-        </p>
+    <div class="w-full">
+        {
+            cv.data.description && (
+                <p class="text-sm font-mono not-italic mx-2 lg:mx-0">
+                    {cv.data.description}
+                </p>
+            )
+        }
+        <div class="cv-container text-sm">
+            <Content />
+        </div>
     </div>
 </section>
