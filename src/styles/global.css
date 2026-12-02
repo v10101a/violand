@@ -331,6 +331,7 @@ html.dark .active {
 
 .work-list {
     padding-right: 1rem;
+    padding-bottom: 1.5rem;
     display: flex;
     flex-direction: column;
 }

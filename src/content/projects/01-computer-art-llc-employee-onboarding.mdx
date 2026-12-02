@@ -1,0 +1,34 @@
+---
+title: "Employee Onboarding"
+date: 2026-10
+tags:
+  ["Performance", "Web", "AV"]
+description: "This evening we will prepare each and every one of you to be productive, skilled future [Computer Art, LLC](https://computerart.llc/) employees. A live, participatory audiovisual performance."
+heroImage: "/images/projects/employee-onboarding.jpg"
+---
+
+import Gallery from '../../components/mdx/Gallery.astro';
+import Caption from '../../components/mdx/Caption.astro';
+
+WELCOME TO COMPUTER ART LLC Employee onboarding! This evening we will prepare each and every one of you to be productive, skilled future computer art LLC employees. A live paticipatory audio-visual performance by Computer Art, LLC (viola he and Jame Conye)
+
+Jame is on stage with PowerPoint pulled up, doing a presentation to onboard the audience as future employees of our company. The audience scans a QR code to clock in, and then things go wrong! we turn a stuck infomercial and brickbreaker into audiovisual, viola does a musical number, audience's phones get hacked, and we ask the audience to play mini games and help us reboot the computer!!!!
+
+We built custom software for the performance: A small express + websocket + OSC server that serves two web pages. one as backend for performer control, and one draws a fake Mac OS X desktop but in the browser, projected in the venue. Because there's a lot of audience interaction, I deployed a central server on fly.io with a public URL! Audience scan a QR, log in on their phone, and use the phone to interact with the show. The interactions are small json messages sent over a websocket to fly.io, then forwarded to our laptops that also connect to Ableton and TouchDesigner.
+
+Performed at:
+  - El Rey Theater, LA
+  - The Midway, SF
+  - Elsewhere, NYC
+
+<Caption text="photos by Tierney Cyren and Sidney San Martin"> 
+<Gallery cols={2}>
+    <img src="/images/projects/employee-onboarding/control.jpg" alt="control page" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/activity-monitor.jpg" alt="An Activity Monitor" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/powerpoint.jpg" alt="MacOS desktop with PowerPoint" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/brickbreaker.jpg" alt="Brickbreaker gameplay: a spinning beach ball and blue paddle below rows of desktop files, with broken icons and the game's “You dropped the ball.” warning" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/5.jpg" alt="performance photo" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/2.jpg" alt="performers on stage instructing audience" loading="lazy" />
+    <img src="/images/projects/employee-onboarding/4.jpg" alt="performance photo" loading="lazy" style={{ gridColumn: "1 / -1" }} />
+</Gallery>
+</Caption>

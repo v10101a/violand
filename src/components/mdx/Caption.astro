@@ -16,6 +16,15 @@ const { text } = Astro.props;
         margin: 1rem 0;
     }
 
+    /* whatever is captioned (img, Gallery, video…) hugs its caption */
+    .mdx-caption > :global(*:not(figcaption)) {
+        margin-bottom: 0;
+    }
+
+    .mdx-caption > :global(img) {
+        display: block;
+    }
+
     .mdx-caption figcaption {
         font-family: var(--font-mono);
         font-size: 0.8rem;
